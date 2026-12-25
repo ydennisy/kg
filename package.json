@@ -31,7 +31,7 @@
     "@tiptap/pm": "^3.32.0",
     "@tiptap/react": "^3.32.0",
     "@tiptap/starter-kit": "^3.32.0",
-    "better-auth": "1.7.8",
+    "better-auth": "1.7.16",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.4",
     "katex": "0.18.10",
